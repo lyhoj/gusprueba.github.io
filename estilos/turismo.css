@@ -1,0 +1,68 @@
+body{
+    margin:0;
+    font-family: Arial;
+}
+
+nav{
+    background:#333;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.carousel{
+    width:80%;
+    height:400px;
+    margin:30px auto;
+    overflow:hidden;
+    position:relative;
+}
+
+.carousel img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    position:absolute;
+    opacity:0;
+    transition:1s;
+}
+
+.carousel img.active{
+    opacity:1;
+}
+h1{
+    text-align:center;
+}
+
+/*section areas*/
+.areas{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    width: 250px;
+    box-shadow: gray;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+footer{
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 20px;
+}
